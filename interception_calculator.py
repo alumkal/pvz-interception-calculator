@@ -82,7 +82,7 @@ def calcImp(xg, yg, rnd, dl, stackHigher=False, isIced=False, verbosity=1):
             if int(h) < 0:
                 state = 72
                 h = 0
-                countDown = 25 if not isIced else 50
+                countDown = 25 if not isIced else 51
         elif state == 72:
             countDown -= 1
             existTime += 1
@@ -144,7 +144,7 @@ def calcRoofImp(xg, yg, rnd, dl, stackHigher=False, isIced=False, verbosity=1):
                 state = 72
                 h = 0
                 real_h = 0
-                countDown = 25 if not isIced else 50
+                countDown = 25 if not isIced else 51
         elif state == 72:
             countDown -= 1
             existTime += 1
